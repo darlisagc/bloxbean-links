@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloxBean Links</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: #0d1117;
+            color: #e6edf3;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            text-align: center;
+            padding: 2rem;
+            max-width: 500px;
+            width: 100%;
+        }
+
+        .logo {
+            width: 120px;
+            height: auto;
+            margin-bottom: 1.5rem;
+            filter: invert(1);
+        }
+
+        h1 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            color: #f0f6fc;
+        }
+
+        .tree {
+            text-align: left;
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            padding: 1.5rem 2rem;
+            font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', monospace;
+            font-size: 0.95rem;
+            line-height: 2.2;
+        }
+
+        .tree-root {
+            color: #8b949e;
+            font-weight: 600;
+        }
+
+        .tree-branch {
+            color: #484f58;
+        }
+
+        .tree a {
+            color: #58a6ff;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .tree a:hover {
+            color: #79c0ff;
+            text-decoration: underline;
+        }
+
+        .tree .icon {
+            margin-right: 0.4rem;
+        }
+
+        .footer {
+            margin-top: 2rem;
+            color: #484f58;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="logo.svg" alt="BloxBean" class="logo">
+        <h1>BloxBean</h1>
+        <div class="tree">
+            <div class="tree-root">bloxbean/</div>
+            <div>
+                <span class="tree-branch">&nbsp;&nbsp;&#9500;&#9472;&#9472;</span>
+                <span class="icon">&#128172;</span>
+                <a href="https://discord.gg/rksx3X7JXS" target="_blank" rel="noopener">discord</a>
+            </div>
+            <div>
+                <span class="tree-branch">&nbsp;&nbsp;&#9492;&#9472;&#9472;</span>
+                <span class="icon">&#127760;</span>
+                <a href="https://www.bloxbean.com/" target="_blank" rel="noopener">bloxbean.com</a>
+            </div>
+        </div>
+        <p class="footer">Scan the QR code to visit this page</p>
+    </div>
+</body>
+</html>
